@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeStudio — Веб-дизайн и разработка</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .portfolio {
+            margin: 60px 0;
+        }
+
+        .portfolio h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-img {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+        }
+
+        .project-content {
+            padding: 20px;
+        }
+
+        .project-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .about {
+            background: #f9f9f9;
+            padding: 60px 20px;
+            margin: 60px 0;
+            border-radius: 10px;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .about p {
+            font-size: 16px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .service {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .service h3 {
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .stat {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CreativeStudio</div>
+            <ul>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Создаем прекрасные сайты</h1>
+        <p>Веб-дизайн и разработка высочайшего качества</p>
+        <a href="#" class="btn">Начать проект</a>
+    </section>
+
+    <div class="container">
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Завершённых проектов</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">30+</div>
+                <div class="stat-label">Довольных клиентов</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Лет опыта</div>
+            </div>
+        </div>
+
+        <section class="portfolio" id="portfolio">
+            <h2>Наши работы</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">Проект 1</div>
+                    <div class="project-content">
+                        <h3>E-commerce платформа</h3>
+                        <p>Современный интернет-магазин с полной функциональностью</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">Проект 2</div>
+                    <div class="project-content">
+                        <h3>Корпоративный сайт</h3>
+                        <p>Профессиональный сайт для IT компании</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">Проект 3</div>
+                    <div class="project-content">
+                        <h3>Мобильное приложение</h3>
+                        <p>Веб-версия популярного приложения</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="service">
+                <h3>🎨 Веб-дизайн</h3>
+                <p>Современные и красивые интерфейсы, которые нравятся пользователям</p>
+            </div>
+            <div class="service">
+                <h3>💻 Разработка</h3>
+                <p>Надёжный код, быстрые сайты и полная функциональность</p>
+            </div>
+            <div class="service">
+                <h3>📱 Адаптив</h3>
+                <p>Отличный внешний вид на всех устройствах</p>
+            </div>
+            <div class="service">
+                <h3>⚡ Оптимизация</h3>
+                <p>Быстрая загрузка и хороший SEO</p>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>О нас</h2>
+            <p>
+                CreativeStudio — это команда опытных разработчиков и дизайнеров, которые создают
+                красивые и функциональные веб-проекты. Мы работаем с компаниями разного размера,
+                помогая им достичь своих целей в интернете. Каждый проект — это уникальный
+                путешествие вместе с клиентом к успеху.
+            </p>
+        </section>
+    </div>
+
+    <footer id="contacts">
+        <p>&copy; 2024 CreativeStudio. Все права защищены.</p>
+        <p>Email: hello@creativestudio.ru | Phone: +7 (999) 123-45-67</p>
+    </footer>
+</body>
+</html>
